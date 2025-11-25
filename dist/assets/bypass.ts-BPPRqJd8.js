@@ -1,0 +1,2 @@
+(function(){(()=>{const t=e=>{try{e.stopImmediatePropagation?.()}catch{}},i=["visibilitychange","webkitvisibilitychange","mozvisibilitychange","msvisibilitychange","pageshow","pagehide"];for(const e of i)document.addEventListener(e,t,!0);document.addEventListener("focus",t,!0),document.addEventListener("blur",t,!0),window.addEventListener("focus",t,!0),window.addEventListener("blur",t,!0);try{console.log("[Bypass] capture listeners attached at",document.readyState)}catch{}})();
+})()
